@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dagg3r0011.github.io/rotajusta/sitemap.xml
